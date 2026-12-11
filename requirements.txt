@@ -1,0 +1,8 @@
+# Simple baselines (01_baselines): CPU is enough.
+numpy
+pandas>=2.2          # groupby(...).apply(..., include_groups=False) needs pandas 2.2+
+scikit-learn
+sentence-transformers   # MiniLM (all-MiniLM-L6-v2) embeddings
+torch
+# LogDLR (02_logdlr) additionally needs: lightning, a CUDA GPU (T4 used), and the LogDLR repo
+# (github.com/yingsw79/LogDLR). Do NOT install the repo's requirements.txt; see 02_logdlr/*.py.
